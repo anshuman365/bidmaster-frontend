@@ -1,0 +1,7 @@
+{
+  "name": "BidMaster Pro - Online Bidding Platform",
+  "description": "A comprehensive enterprise-grade auction platform featuring real-time bidding, multi-role management, advanced analytics, and AI-driven auction insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
